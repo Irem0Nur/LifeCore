@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.lifecoretmp.app-mergeDebugResources-30:/values-h720dp-v13/values-h720dp-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\iremm\\.gradle\\caches\\transforms-4\\df74a9ca8cc0c70aff307d572cd996b4\\transformed\\appcompat-1.6.1\\res\\values-h720dp-v13\\values-h720dp-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "66",
+                        "endOffsets": "117"
+                    }
+                }
+            ]
+        }
+    ]
+}
