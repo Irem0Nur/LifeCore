@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.lifecoretmp.app-mergeDebugResources-30:/values-v17/values-v17.xml",
+            "outputFile": "com.tempproject.app-mergeDebugResources-32:/values-v17/values-v17.xml",
             "map": [
                 {
                     "source": "C:\\Users\\iremm\\.gradle\\caches\\transforms-4\\df74a9ca8cc0c70aff307d572cd996b4\\transformed\\appcompat-1.6.1\\res\\values-v17\\values-v17.xml",

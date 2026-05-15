@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.lifecoretmp.app-mergeDebugResources-30:/values-small-v4/values-small-v4.xml",
+            "outputFile": "com.tempproject.app-mergeDebugResources-32:/values-small-v4/values-small-v4.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\iremm\\.gradle\\caches\\transforms-4\\f7ffb9a0c27ece221070f137d2d5e980\\transformed\\material-1.1.0\\res\\values-small-v4\\values-small-v4.xml",
+                    "source": "C:\\Users\\iremm\\.gradle\\caches\\transforms-4\\df78780c199cfee2e61c3e8c16e9705a\\transformed\\material-1.6.1\\res\\values-small-v4\\values-small-v4.xml",
                     "from": {
                         "startLines": "2,3,4,5",
                         "startColumns": "4,4,4,4",

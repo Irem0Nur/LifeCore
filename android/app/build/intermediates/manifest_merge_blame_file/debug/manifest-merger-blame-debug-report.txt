@@ -1,6 +1,6 @@
 1<?xml version="1.0" encoding="utf-8"?>
 2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-3    package="com.lifecoretmp"
+3    package="com.tempproject"
 4    android:versionCode="1"
 5    android:versionName="1.0" >
 6
@@ -27,18 +27,18 @@
 19
 20    <permission
 20-->[androidx.core:core:1.9.0] C:\Users\iremm\.gradle\caches\transforms-4\cf59454d728e6469bbd2061f8edc4b27\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
-21        android:name="com.lifecoretmp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+21        android:name="com.tempproject.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
 21-->[androidx.core:core:1.9.0] C:\Users\iremm\.gradle\caches\transforms-4\cf59454d728e6469bbd2061f8edc4b27\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
 22        android:protectionLevel="signature" />
 22-->[androidx.core:core:1.9.0] C:\Users\iremm\.gradle\caches\transforms-4\cf59454d728e6469bbd2061f8edc4b27\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
 23
-24    <uses-permission android:name="com.lifecoretmp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+24    <uses-permission android:name="com.tempproject.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
 24-->[androidx.core:core:1.9.0] C:\Users\iremm\.gradle\caches\transforms-4\cf59454d728e6469bbd2061f8edc4b27\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
 24-->[androidx.core:core:1.9.0] C:\Users\iremm\.gradle\caches\transforms-4\cf59454d728e6469bbd2061f8edc4b27\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
 25
 26    <application
 26-->C:\Users\iremm\Desktop\LifeCore\android\app\src\main\AndroidManifest.xml:5:5-24:19
-27        android:name="com.lifecoretmp.MainApplication"
+27        android:name="com.tempproject.MainApplication"
 27-->C:\Users\iremm\Desktop\LifeCore\android\app\src\main\AndroidManifest.xml:6:7-38
 28        android:allowBackup="false"
 28-->C:\Users\iremm\Desktop\LifeCore\android\app\src\main\AndroidManifest.xml:10:7-34
@@ -58,7 +58,7 @@
 36-->C:\Users\iremm\Desktop\LifeCore\android\app\src\debug\AndroidManifest.xml:6:9-44
 37        <activity
 37-->C:\Users\iremm\Desktop\LifeCore\android\app\src\main\AndroidManifest.xml:12:7-23:18
-38            android:name="com.lifecoretmp.MainActivity"
+38            android:name="com.tempproject.MainActivity"
 38-->C:\Users\iremm\Desktop\LifeCore\android\app\src\main\AndroidManifest.xml:13:9-37
 39            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
 39-->C:\Users\iremm\Desktop\LifeCore\android\app\src\main\AndroidManifest.xml:15:9-118
@@ -92,7 +92,7 @@
 54-->[androidx.emoji2:emoji2:1.2.0] C:\Users\iremm\.gradle\caches\transforms-4\c5e52fb93a5b59d2c52deb8c57946780\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
 55            android:name="androidx.startup.InitializationProvider"
 55-->[androidx.emoji2:emoji2:1.2.0] C:\Users\iremm\.gradle\caches\transforms-4\c5e52fb93a5b59d2c52deb8c57946780\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
-56            android:authorities="com.lifecoretmp.androidx-startup"
+56            android:authorities="com.tempproject.androidx-startup"
 56-->[androidx.emoji2:emoji2:1.2.0] C:\Users\iremm\.gradle\caches\transforms-4\c5e52fb93a5b59d2c52deb8c57946780\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
 57            android:exported="false" >
 57-->[androidx.emoji2:emoji2:1.2.0] C:\Users\iremm\.gradle\caches\transforms-4\c5e52fb93a5b59d2c52deb8c57946780\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37

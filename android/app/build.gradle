@@ -13,14 +13,20 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.lifecoretmp"
+    namespace "com.tempproject"
+
+    buildFeatures {
+        buildConfig true
+    }
+
     defaultConfig {
-        applicationId "com.lifecoretmp"
+        applicationId "com.tempproject"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
         versionName "1.0"
     }
+
     signingConfigs {
         debug {
             storeFile file('debug.keystore')
@@ -29,6 +35,7 @@ android {
             keyPassword 'android'
         }
     }
+
     buildTypes {
         debug {
             signingConfig signingConfigs.debug
@@ -39,6 +46,7 @@ android {
             proguardFiles getDefaultProguardFile("proguard-android.txt"), "proguard-rules.pro"
         }
     }
+
     packagingOptions {
         jniLibs {
             useLegacyPackaging true
